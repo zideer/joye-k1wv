@@ -1,0 +1,7 @@
+node_modules/
+dist/
+raw-images/
+vibe_images/
+.DS_Store
+*.local
+.vite/

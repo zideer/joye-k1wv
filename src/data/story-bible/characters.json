@@ -1,0 +1,151 @@
+{
+  "book": "K1-WV 幼儿园小班寒假（2024-01-21 — 2024-02-05）",
+  "children": [
+    {
+      "id": "joye",
+      "name": "于佳宜",
+      "englishName": "Joye",
+      "gender": "女",
+      "age": "3 岁 6 个月",
+      "birthday": "2020-07-10",
+      "class": "小一班（Sunshine Class）",
+      "appearance": "齐肩黑发、左侧黄色星星发卡；春节穿红棉袄红围巾，出门戴黄色毛线帽和姜黄色手套；在家穿白打底衫和鹅黄色背带裙",
+      "personality": ["活泼好奇", "善良", "会舍不得", "想念一个人时会安静下来"],
+      "likes": ["画画", "滑梯", "会亮的东西：仙女棒、兔子灯、红灯笼"],
+      "flaw": "在人多的地方会发怵；开学前夜会紧张得睡不着",
+      "arcInThisBook": "从放假的新鲜，到想念小豆子与老师，再到被一颗糖接住、把好汤圆换给朋友、学会照顾一盏灯，最后带着紧张和期待收拾好书包",
+      "appearancesInThisBook": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": "liwenyun",
+      "name": "李文允",
+      "gender": "男",
+      "age": "3 岁",
+      "class": "小一班",
+      "appearance": "黑色短发、齐刘海、深蓝色小开衫、米色裤子；冬天加一条深灰围巾，口袋里装着水果糖",
+      "personality": ["安静", "专注", "害羞", "心很细"],
+      "likes": ["钢琴声", "小汽车", "把糖分给朋友"],
+      "flaw": "太害羞，想给东西也只站在旁边，不开口",
+      "arcInThisBook": "庙会上把唯一一颗橘子糖递出去；灯会上带了三颗糖，一颗颗分完，还留着嘉桐的那一颗",
+      "family": "妈妈是钢琴老师李老师（佳宜的钢琴老师）；爸爸上班很早",
+      "firstAppearance": 8,
+      "appearancesInThisBook": [5, 10]
+    },
+    {
+      "id": "weijiayue",
+      "name": "魏佳悦",
+      "gender": "女",
+      "age": "3 岁",
+      "class": "小一班",
+      "appearance": "黑色双马尾扎粉色蝴蝶结；做客那天穿红色棉裙，裙摆上有金色小花",
+      "personality": ["活泼", "爱漂亮", "有主见", "有一点小倔"],
+      "likes": ["公主裙", "转圈", "亮闪闪的小贴纸", "小发卡"],
+      "flaw": "太在意“好看”，东西弄坏了会先难过",
+      "arcInThisBook": "她的“公主汤圆”破了，接受“云朵汤圆”这个名字；和佳宜拉钩，约好春天一起穿裙子转圈",
+      "firstAppearance": 9,
+      "appearancesInThisBook": [6, 10]
+    },
+    {
+      "id": "fangjiatong",
+      "name": "方嘉桐",
+      "gender": "男",
+      "age": "3 岁",
+      "class": "小一班",
+      "appearance": "黑色短发、圆脸、绿色小外套、卡其色裤子；雪天戴一顶毛线帽，帽檐压得很低",
+      "personality": ["爱观察", "爱提问", "喜欢机械", "专注"],
+      "likes": ["玩具车", "轮子", "工程车", "研究雪地上的印子"],
+      "flaw": "专注起来听不见别人叫他；不太会安慰人",
+      "arcInThisBook": "在第一场雪里研究车轮印和雪的厚度，和佳宜一起堆了一个雪人",
+      "family": "爸爸方明是汽车工程师",
+      "firstAppearance": 10,
+      "appearancesInThisBook": [3, 10]
+    },
+    {
+      "id": "yangyilu",
+      "name": "杨依鹿",
+      "gender": "女",
+      "age": "3 岁",
+      "class": "小一班",
+      "appearance": "两条小辫子、蝴蝶发夹、淡紫色小裙子；冬天外面加一件米白色小外套",
+      "personality": ["爱装扮", "会照顾人", "想象力丰富"],
+      "likes": ["公主裙", "娃娃", "看病游戏", "做手工"],
+      "flaw": "游戏被打断时会难过，需要提前说好",
+      "arcInThisBook": "把“看病”游戏搬到兔子灯身上，说“灯空了，才能装进光”；灯会上提着自己那只耳朵笔直的兔子灯",
+      "family": "爸爸是医生",
+      "firstAppearance": 9,
+      "appearancesInThisBook": [8, 10]
+    },
+    {
+      "id": "zhangshenpu",
+      "name": "张申浦",
+      "gender": "男",
+      "age": "3 岁",
+      "class": "小一班",
+      "appearance": "黑色短发、橙色小披风（自己画了星星）、红色运动鞋；冬天披风里面塞了一件厚棉衣",
+      "personality": ["活泼", "热心", "爱模仿英雄", "急脾气"],
+      "likes": ["奥特曼", "披风", "保护朋友", "当队长"],
+      "flaw": "行动比提醒快，常忘了先问一声别人准备好了没有",
+      "arcInThisBook": "舞龙时差点撞到佳宜，学会“站到线外面”；立春自称“春天守护队”，封佳宜为副队长",
+      "firstAppearance": 11,
+      "appearancesInThisBook": [2, 9, 10]
+    }
+  ],
+  "grownups": [
+    {
+      "id": "dad",
+      "name": "于爸爸",
+      "role": "佳宜的爸爸 · 程序员",
+      "appearance": "细框圆眼镜、浅蓝色连帽衫或衬衫；冬天外面套一件深色棉服",
+      "traits": ["爱女儿", "幽默", "会用代码打比方", "贴春联贴歪了也不改"],
+      "appearancesInThisBook": [1, 2, 5, 8, 9, 10]
+    },
+    {
+      "id": "mom",
+      "name": "于妈妈",
+      "role": "佳宜的妈妈",
+      "appearance": "黑色长发低马尾、珊瑚色开衫",
+      "traits": ["温柔", "有耐心", "会在门框上画刻线", "把歪饺子单独放一边"],
+      "appearancesInThisBook": [1, 2, 3, 4, 6, 8, 10]
+    },
+    {
+      "id": "teacher-lin",
+      "name": "林老师",
+      "role": "小一班班主任",
+      "appearance": "齐耳短发、米色针织开衫、胸前别一枚向日葵胸针（本册不出场，只出现在照片与语音里）",
+      "traits": ["温和", "有原则", "记得每个孩子的小事", "放假时回园给小豆子浇水"],
+      "appearancesInThisBook": [4, 10]
+    },
+    {
+      "id": "teacher-he",
+      "name": "何老师",
+      "role": "小一班生活老师",
+      "appearance": "头发盘起来、浅蓝色围裙（本册不出场，只被提到）",
+      "traits": ["细心", "爱干净", "放假前把全班的小杯子都洗过了"],
+      "appearancesInThisBook": []
+    },
+    {
+      "id": "teacher-li",
+      "name": "李老师",
+      "role": "李文允的妈妈 · 钢琴老师",
+      "appearance": "黑色长发盘起、淡紫色连衣裙外搭深色大衣",
+      "traits": ["从容", "耐心", "替儿子把不好意思说的话说出来"],
+      "appearancesInThisBook": [5]
+    },
+    {
+      "id": "fang-ming",
+      "name": "方明",
+      "role": "方嘉桐的爸爸 · 汽车工程师",
+      "appearance": "短发、深绿色工装外套、笑起来和嘉桐一样有酒窝；手套比儿子的脸还大",
+      "traits": ["认真", "爱观察", "说“先看一看，再想一想”"],
+      "appearancesInThisBook": [3]
+    },
+    {
+      "id": "doctor-yang",
+      "name": "杨医生",
+      "role": "杨依鹿的爸爸 · 医生",
+      "appearance": "不出场；只以依鹿转述的一句话存在：“先别怕，我们看一看。”",
+      "traits": ["耐心", "温和", "教女儿轻轻放下听诊器"],
+      "appearancesInThisBook": []
+    }
+  ]
+}
