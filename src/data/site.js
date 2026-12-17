@@ -15,7 +15,7 @@ export const site = {
   repoName: 'joye-k1wv',
   ageRange: '3—4 岁 · 亲子共读',
   theme: '冬天很冷，我们很暖。',
-  motto: '放假啦，可是小一班还住在我心里。'
+  motto: '过年啦，兔子灯摇啊摇。'
 };
 
 const stagePlan = [
