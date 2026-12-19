@@ -5,24 +5,24 @@ export default {
   age: '3 岁 6 个月',
   chapter: 2,
   category: 'growth',
-  keywords: ['元宵节', '花灯', '开学前夜', '成长小口袋', '小豆子'],
+  keywords: ['迎春灯会', '灯笼', '开学前夜', '成长小口袋', '小豆子'],
   summary:
-    '元宵节的晚上，我提着兔子灯去看花灯，猜中了一个关于月亮的灯谜。回家后，我把一整个寒假装进成长小口袋，明天，小一班就开学了。',
+    '寒假最后一天的晚上，快过年了，我提着兔子灯去小区的迎春灯会看灯笼，猜中了一个关于月亮的灯谜。回家后，我把一整个寒假装进成长小口袋，明天，小一班就开学了。',
   cover: {
     src: 'images/stories/10.webp',
-    alt: '元宵节的夜晚，佳宜提着兔子灯站在挂满红灯笼的雪路上，爸爸妈妈走在两边，灯笼的光落在雪上',
+    alt: '寒假最后一天的夜晚，快过年了，佳宜提着兔子灯站在挂满红灯笼的雪路上，爸爸妈妈走在两边，灯笼的光落在雪上',
     description:
-      '元宵节的夜晚，小区挂满红灯笼的小路上落着薄雪。佳宜穿红色羽绒服、戴黄色毛线帽，双手提着一只白纸兔子灯，兔子灯里的烛光把她的脸和脚下的雪都照成暖黄色。爸爸和妈妈走在她两边，爸爸手里也提着一盏小小的红灯笼。远处有更多暖黄的灯，天空是深蓝色的。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, Lantern Festival night on a snowy path in a Chinese residential neighborhood. Strings of glowing red lanterns hang overhead; thin snow covers the path. A 3-year-old Chinese girl named Joye (shoulder-length black hair under a yellow knit beanie, small yellow star hairpin, red puffy coat, mustard-yellow mittens) carries a white paper rabbit lantern with both hands; candlelight glows through the paper and lights her face and the snow below in warm gold. Her father (thin round glasses, dark padded jacket) walks on one side holding a small red lantern; her mother (low ponytail, coral knit cardigan under a cream coat) walks on the other side. More warm lights in the soft distance, deep blue winter sky, gentle falling snowflakes. Honey, amber and deep-blue tones. No text, no letters, no words anywhere. 4:3 composition, warm festive night mood, high quality.`
+      '寒假最后一天的夜晚，快过年了，小区挂满红灯笼的小路上落着薄雪。佳宜穿红色羽绒服、戴黄色毛线帽，双手提着一只白纸兔子灯，兔子灯里的烛光把她的脸和脚下的雪都照成暖黄色。爸爸和妈妈走在她两边，爸爸手里也提着一盏小小的红灯笼。远处有更多暖黄的灯，天空是深蓝色的。',
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, winter evening just before Spring Festival on a snowy path in a Chinese residential neighborhood decorated with red lanterns for the upcoming New Year. Strings of glowing red lanterns hang overhead; thin snow covers the path. A 3-year-old Chinese girl named Joye (shoulder-length black hair under a yellow knit beanie, small yellow star hairpin, red puffy coat, mustard-yellow mittens) carries a white paper rabbit lantern with both hands; candlelight glows through the paper and lights her face and the snow below in warm gold. Her father (thin round glasses, dark padded jacket) walks on one side holding a small red lantern; her mother (low ponytail, coral knit cardigan under a cream coat) walks on the other side. More warm lights in the soft distance, deep blue winter sky, gentle falling snowflakes. Honey, amber and deep-blue tones. No text, no letters, no words anywhere. 4:3 composition, warm festive night mood, high quality.`
   },
   body: [
-    '今天是元宵节，也是寒假的最后一天。',
-    '早上，妈妈煮了汤圆。白白胖胖的汤圆在碗里打转，像十五的月亮掉进了碗里，一个挨着一个。',
+    '今天是寒假的最后一天。快过年了，小区里提前挂起了红灯笼。',
+    '早上，妈妈煮了汤圆。白白胖胖的汤圆在碗里打转，像一小碗月亮掉进了碗里，一个挨着一个。',
     '我咬了一口，黑芝麻馅慢慢地流出来，烫得我“哈”了一声。',
     '妈妈说：“慢慢吃。今天有的是时间。”',
     '可是今天的时间，好像跑得特别快。',
     '上午我还在拼一列长长的积木火车，中午太阳就到了窗户中间，下午的影子就拉得长长的了。',
-    '天快黑的时候，爸爸说：“走，去看花灯。”',
+    '天快黑的时候，爸爸说：“走，去看灯笼。小区提前办了迎春灯会。”',
     '我提起兔子灯。它的耳朵还有一点点歪，是那天杨依鹿贴好的。',
     '妈妈帮我把蜡烛点着。小火苗在兔子的肚子里，安安静静地站着。',
     '我们下楼。楼道里的灯是白的，兔子灯的光是暖黄的，走到哪儿，哪儿的墙就软下来一点点。',
@@ -81,7 +81,7 @@ export default {
     '寒假像一只装满糖的口袋，有红的、白的、甜的、响的。今天我要把它系好，装进书包。明天就要上幼儿园了，我有一点紧张，可是想到小豆子、林老师和朋友们，我就又想快一点到明天。春天已经在路上，我也要出发了。',
   questions: [
     {
-      q: '元宵节晚上，佳宜猜中了什么灯谜？她是怎么猜出来的？',
+      q: '逛灯会的那天晚上，佳宜猜中了什么灯谜？她是怎么猜出来的？',
       a: '谜面是“有时落在山腰，有时挂在树梢，有时像个圆盘，有时像把镰刀”，她猜是月亮，因为月亮有时圆、有时弯，还会挂在树梢和山边。家长提示：可以给孩子们念一念这个谜面，让他们说说还见过月亮哪些样子。'
     },
     {

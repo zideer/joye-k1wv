@@ -118,7 +118,7 @@ export const charactersPage = {
             <ol class="rules-list">
               ${classRules.map((rule, index) => `<li><span>${String(index + 1).padStart(2, '0')}</span><p>${rule}</p></li>`).join('')}
             </ol>
-            <a class="text-link" href="#/stories/2">读《大年初一，红包在我口袋里发热》 ${icon('arrowRight')}</a>
+            <a class="text-link" href="#/stories/2">读《寒假第二天，我们先排练了一次过年》 ${icon('arrowRight')}</a>
           </div>
         </section>
 

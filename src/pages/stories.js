@@ -86,7 +86,7 @@ export const storiesPage = {
             <div class="page-hero__text">
               <p class="eyebrow"><span class="eyebrow__line"></span>K1-WV · 10 篇</p>
               <h1>故事目录</h1>
-              <p>从除夕的那副春联，到元宵夜的那盏兔子灯。可以顺着读，也可以只找今天想看的那个名字。</p>
+              <p>从寒假第一天的那副春联，到开学前夜的那盏兔子灯。可以顺着读，也可以只找今天想看的那个名字。</p>
             </div>
             <div class="page-hero__stats">
               <div><strong>${stories.length}</strong><span>全部故事</span></div>

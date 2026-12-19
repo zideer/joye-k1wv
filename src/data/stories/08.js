@@ -16,7 +16,7 @@ export default {
     prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, cozy living room at dusk with the main lights off. A small white paper rabbit lantern stands on the wooden floor, a short candle glowing inside, warm golden light shining through the translucent paper, casting a large soft rabbit shadow on the wall. Two 3-year-old Chinese girls crouch beside it: Joye (shoulder-length black hair, small yellow star hairpin, red knit sweater) holds the lantern's bamboo frame steady; her friend (two little braids, butterfly hair clips, light-lavender dress) gently supports one drooping paper ear with a single finger, serious and careful like a little doctor. Honey and amber tones, deep warm shadows. No text, no letters, no words anywhere. 4:3 composition, magical quiet mood, high quality.`
   },
   body: [
-    '元宵节快到了。妈妈说，元宵节的晚上，小朋友要提着灯笼走一走。',
+    '再过些天就是元宵节了。妈妈说，元宵节的晚上，小朋友要提着灯笼走一走。',
     '“我想要一个兔子灯。”我说。',
     '妈妈本来想在商店买一个，可是杨依鹿的妈妈说：“不如来我们家做吧。依鹿的爸爸会扎兔子灯。”',
     '于是，今天下午，我去了杨依鹿家。',
@@ -67,7 +67,7 @@ export default {
     '我们两个都不敢大声说话了，好像怕把墙上的兔子吓跑。',
     '临走的时候，杨依鹿把一个小纸盒塞给我。里面是她画的几张画，每一张都是一只兔子，有的耳朵是好的，有的耳朵是歪的。',
     '她说：“歪耳朵那张，是给它留的。”',
-    '“明天元宵节，我们一起提着灯走一走。”我说。',
+    '“等元宵节那天，我们一起提着灯走一走。”我说。',
     '“拉钩。”她说。',
     '回家的路上，我一直想着屋里那只亮起来的兔子。',
     '原来，一盏灯不是没有心的。它的心里，住着一小截蜡烛，和一点点光。'

@@ -55,12 +55,12 @@ const catalog = () => `
 `;
 
 const sceneGallery = [
-  { src: 'images/stories/01.webp', label: '除夕的家', note: '红纸、浆糊和一副歪歪扭扭的春联' },
+  { src: 'images/stories/01.webp', label: '寒假里的红春联', note: '红纸、浆糊和一副歪歪扭扭的春联' },
   { src: 'images/stories/03.webp', label: '下雪的小区', note: '第一场雪落在袖子上，就化了' },
   { src: 'images/stories/05.webp', label: '年前的小庙会', note: '糖画、风车和一整条街的甜味' },
   { src: 'images/stories/06.webp', label: '家里的饭桌', note: '汤圆圆圆的，有一个破了，像一朵云' },
   { src: 'images/stories/08.webp', label: '阳台上的兔子灯', note: '依鹿说，灯空了，才能装进光' },
-  { src: 'images/stories/10.webp', label: '元宵的灯会', note: '灯笼亮着，春天就在前头' },
+  { src: 'images/stories/10.webp', label: '迎春的灯会', note: '灯笼亮着，春天就在前头' },
   { src: 'images/decorations/home.webp', label: '家里的书桌', note: '爸爸的电脑，妈妈的牛奶，我的蜡笔' },
   { src: 'images/decorations/winter-window.webp', label: '冬天的窗台', note: '幼儿园那一头，小豆子在晒太阳' }
 ];
@@ -127,7 +127,7 @@ export const aboutPage = {
             <article class="worldview-card">
               <span class="worldview-card__icon">${icon('clock')}</span>
               <h3>小班寒假</h3>
-              <p>故事从除夕前一天开始，到元宵夜结束。三十天里，佳宜从教室回到家里，又从家里走到雪地和庙会；上一件小事，会在下一周留下痕迹。</p>
+              <p>故事从寒假第一天开始，到开学前夜结束。三十天里，佳宜从教室回到家里，又从家里走到雪地和庙会；上一件小事，会在下一周留下痕迹。</p>
             </article>
             <article class="worldview-card">
               <span class="worldview-card__icon">${icon('clover')}</span>

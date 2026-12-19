@@ -99,19 +99,19 @@ if (stories.length !== TARGET_COUNT) {
   hasWarning = true;
 }
 
-if (stories[0] && !(stories[0].body || []).join('').includes('除夕')) {
-  console.log('\n第 1 篇应从“除夕”开始写。');
+if (stories[0] && (stories[0].body || []).join('').includes('今天是除夕')) {
+  console.log('\n第 1 篇是寒假第一天（2024 年除夕为 02-09），不能写成除夕当天。');
   hasWarning = true;
 }
 
 if (stories[0] && stories[0].date !== '2024-01-21') {
-  console.log('\n第 1 篇日期应为除夕 2024-01-21。');
+  console.log('\n第 1 篇日期应为寒假第一天 2024-01-21。');
   hasWarning = true;
 }
 
 const lastStory = stories[stories.length - 1];
 if (lastStory && lastStory.date !== '2024-02-05') {
-  console.log('\n最后 1 篇日期应为元宵（开学前夜）2024-02-05。');
+  console.log('\n最后 1 篇日期应为 2024-02-05（寒假最后一天，迎春灯会）。');
   hasWarning = true;
 }
 

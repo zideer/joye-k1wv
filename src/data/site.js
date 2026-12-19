@@ -3,7 +3,7 @@ export const site = {
   english: "Joye's Golden Times",
   tagline: '记录一个普通女孩不普通的成长。',
   description:
-    '原创中文儿童成长故事系列。三岁半女孩于佳宜的幼儿园小班寒假，10 篇小日记：除夕的饺子、初一的红包、第一场雪、热闹的庙会、会看病的兔子灯、元宵的汤圆，还有窗台上那颗没带回家的小豆子。',
+    '原创中文儿童成长故事系列。三岁半女孩于佳宜的幼儿园小班寒假，10 篇小日记：提前贴上的红春联、排练过年的小红包、第一场雪、热闹的庙会、会看病的兔子灯、冬天的汤圆、迎春灯会，还有窗台上那颗没带回家的小豆子。',
   semester: '幼儿园小班寒假',
   semesterCode: 'K1-WV',
   kindergarten: '星光国际幼儿园',
@@ -15,7 +15,7 @@ export const site = {
   repoName: 'joye-k1wv',
   ageRange: '3—4 岁 · 亲子共读',
   theme: '冬天很冷，我们很暖。',
-  motto: '过年啦，兔子灯摇啊摇。'
+  motto: '快过年啦，兔子灯摇啊摇。'
 };
 
 const stagePlan = [

@@ -13,8 +13,8 @@ const hero = () => `
   <section class="hero">
     <div class="hero__text">
       <p class="eyebrow"><span class="eyebrow__line"></span>星光国际幼儿园 · 小一班 · 寒假</p>
-      <h1 class="hero__title">过年啦，<br /><span class="hero__name">兔子灯摇啊摇。</span></h1>
-      <p class="hero__subtitle">这是我三岁半的寒假：除夕的饺子、初一的红包、第一场雪、热闹的庙会，还有元宵夜那盏摇摇晃晃的兔子灯。</p>
+      <h1 class="hero__title">快过年啦，<br /><span class="hero__name">兔子灯摇啊摇。</span></h1>
+      <p class="hero__subtitle">这是我三岁半的寒假：提前贴好的红春联、排练过年的小红包、第一场雪、热闹的庙会，还有开学前夜那盏摇摇晃晃的兔子灯。</p>
       <div class="hero__actions">
         <a class="button button--primary" href="#/stories">${icon('book')} 打开我的寒假日记</a>
         <a class="button button--ghost" href="#/stories/1">${icon('play')} 从第一篇开始读</a>
@@ -35,7 +35,7 @@ const hero = () => `
 
     <div class="hero__visual">
       <div class="hero__image-wrap">
-        <img src="${asset('images/hero/hero.webp')}" alt="除夕傍晚，佳宜站在家门口，门框上贴着红春联，窗里透出暖黄的灯光，屋檐上落着一层薄雪" width="1792" height="1024" fetchpriority="high" />
+        <img src="${asset('images/hero/hero.webp')}" alt="冬日傍晚，佳宜站在家门口，门框上贴着红春联，窗里透出暖黄的灯光，屋檐上落着一层薄雪" width="1792" height="1024" fetchpriority="high" />
         <span class="hero__sticker hero__sticker--top">${icon('sun')} 寒假，开始啦</span>
         <span class="hero__sticker hero__sticker--bottom">${icon('clover')} 小一班</span>
       </div>
@@ -153,7 +153,7 @@ const storyEntrance = () => `
       <div>
         <p class="eyebrow"><span class="eyebrow__line"></span>10 篇小日记</p>
         <h2>一个寒假，一眼看见</h2>
-        <p>从除夕的第一副春联，到元宵夜最后一盏灯笼。每一个小格子，都是一天。</p>
+        <p>从寒假第一天的红春联，到开学前夜最后一盏灯笼。每一个小格子，都是一天。</p>
       </div>
       <a class="text-link" href="#/stories">进入全部故事 ${icon('arrowRight')}</a>
     </div>
@@ -219,8 +219,8 @@ const recommendation = () => {
 
 const entryTimeline = () => {
   const milestones = [
-    { date: '2024-01-21', title: '寒假第一天，撞上了除夕', text: '红纸铺在桌上，饺子在锅里翻滚。', href: '#/stories/1' },
-    { date: '2024-01-22', title: '大年初一', text: '口袋里的红包，热乎乎的。', href: '#/stories/2' },
+    { date: '2024-01-21', title: '寒假第一天，提前贴上了红春联', text: '红纸铺在桌上，饺子在锅里翻滚。', href: '#/stories/1' },
+    { date: '2024-01-22', title: '排练过年', text: '口袋里的红包，热乎乎的。', href: '#/stories/2' },
     { date: '2024-01-24', title: '第一场雪', text: '雪花落在袖子上，变成一颗小水珠。', href: '#/stories/3' },
     { date: '2024-01-27', title: '想小豆子了', text: '林老师发来照片：它在窗台上晒太阳。', href: '#/stories/4' },
     { date: '2024-02-03', title: '会看病的兔子灯', text: '依鹿说，灯空了，才能装进光。', href: '#/stories/8' },
@@ -231,7 +231,7 @@ const entryTimeline = () => {
       <div class="section-heading">
         <p class="eyebrow"><span class="eyebrow__line"></span>寒假时间线</p>
         <h2>从“放假啦”，到“小一班，明天见”</h2>
-        <p>一个三岁半小孩的寒假，从除夕到元宵，一共十个故事。</p>
+        <p>一个三岁半小孩的寒假，从放假第一天到开学前夜，一共十个故事。</p>
       </div>
       <ol class="timeline">
         ${milestones
@@ -255,11 +255,11 @@ const entryTimeline = () => {
 
 const lifeGallery = () => {
   const scenes = [
-    { src: 'images/stories/01.webp', label: '除夕的傍晚', note: '红纸铺在桌上，浆糊有一点凉' },
+    { src: 'images/stories/01.webp', label: '冬日里的红春联', note: '红纸铺在桌上，浆糊有一点凉' },
     { src: 'images/stories/03.webp', label: '下雪的小区', note: '第一场雪落在袖子上，就化了' },
     { src: 'images/stories/05.webp', label: '年前的小庙会', note: '糖画、风车和一整条街的甜味' },
     { src: 'images/stories/08.webp', label: '阳台上的兔子灯', note: '依鹿说，它是一只会看病的灯' },
-    { src: 'images/stories/10.webp', label: '元宵的灯会', note: '灯笼亮着，春天就在前头' },
+    { src: 'images/stories/10.webp', label: '迎春的灯会', note: '灯笼亮着，春天就在前头' },
     { src: 'images/decorations/home.webp', label: '家里的书桌', note: '爸爸的电脑，妈妈的牛奶，我的蜡笔' },
     { src: 'images/decorations/winter-window.webp', label: '冬天的窗台', note: '幼儿园的那一头，小豆子在晒太阳' }
   ];
@@ -300,7 +300,7 @@ const twoWorlds = () => `
           <span class="tag" style="--tag-color:#B98A3E;--tag-soft:#FBF0D7">在家里</span>
           <h3>一张饭桌，一个刻着身高的门框</h3>
           <p>春节前，爸爸把红纸铺在桌上，妈妈把面团揉得软软的。我在门框边踮起脚，看见自己比八月又高了一点点。成长小口袋挂在椅背上，里面装着上学期的小画。</p>
-          <a class="text-link" href="#/stories/1">读《寒假第一天，撞上了除夕》 ${icon('arrowRight')}</a>
+          <a class="text-link" href="#/stories/1">读《寒假第一天，提前贴上了红春联》 ${icon('arrowRight')}</a>
         </div>
       </article>
       <article class="world-card">
@@ -310,7 +310,7 @@ const twoWorlds = () => `
         <div class="world-card__body">
           <span class="tag" style="--tag-color:#5B84A8;--tag-soft:#E8F1F8">在门外</span>
           <h3>一条雪路，一条挂满灯笼的街</h3>
-          <p>第一场雪落在袖子上；庙会的糖画出一个小轮子；元宵夜，整条街的灯笼把雪地照成淡淡的红色。放假了，世界反而变大了。</p>
+          <p>第一场雪落在袖子上；庙会的糖画出一个小轮子；开学前夜，整条街的灯笼把雪地照成淡淡的红色。放假了，世界反而变大了。</p>
           <a class="text-link" href="#/stories/3">读《第一场雪，落在我的袖子上》 ${icon('arrowRight')}</a>
         </div>
       </article>
